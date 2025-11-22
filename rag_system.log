@@ -1,0 +1,136 @@
+2025-11-22 22:49:09,773 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:49:09,784 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:49:09,785 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:49:20,075 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:49:20,076 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:49:22,580 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:49:31,899 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:49:32,023 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:49:32,200 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:52:25,331 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:52:25,333 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:52:25,335 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:52:29,946 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:52:29,946 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:52:31,274 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:52:31,292 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:52:31,445 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:52:31,694 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:53:43,232 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:53:43,248 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:53:43,249 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:53:48,008 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:53:48,008 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:53:49,300 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:53:49,316 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:53:49,437 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:53:49,670 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:54:34,470 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:54:34,489 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:54:34,490 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:54:39,170 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:54:39,171 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:54:40,581 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:54:40,594 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:54:40,726 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:54:40,966 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:55:18,352 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:55:18,368 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:55:18,370 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:55:25,014 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:55:25,014 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:55:27,101 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:55:27,114 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:55:27,246 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:55:27,491 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:56:00,077 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:56:00,097 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:56:00,099 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:56:04,077 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:56:04,077 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:56:05,356 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:56:05,373 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:56:05,548 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:56:05,858 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:56:55,187 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:56:55,211 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:56:55,214 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:56:59,481 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:56:59,482 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:57:01,283 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:57:01,297 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:57:01,467 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:57:01,748 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:57:47,443 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:57:47,466 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:57:47,468 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:57:52,297 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:57:52,298 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:57:53,832 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:57:53,848 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:57:54,012 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:57:54,410 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:58:16,489 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:58:16,499 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:58:16,504 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:58:21,216 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:58:21,217 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:58:22,550 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:58:22,573 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:58:22,821 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:58:23,398 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:59:06,543 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:59:06,571 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:59:06,574 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:59:12,322 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:59:12,322 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:59:14,024 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:59:14,042 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:59:14,231 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 22:59:14,597 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 22:59:53,598 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 22:59:53,631 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 22:59:53,634 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 22:59:58,311 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 22:59:58,312 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 22:59:59,682 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 22:59:59,706 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 22:59:59,906 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 23:00:00,312 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 23:00:45,184 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 23:00:45,209 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 23:00:45,211 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 23:00:49,975 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 23:00:49,976 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 23:00:51,256 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 23:00:51,272 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 23:00:51,460 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 23:00:51,805 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 23:01:46,402 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 23:01:46,448 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 23:01:46,452 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 23:02:01,581 - INFO - regulatory_rag.vector_store - Creating new FAISS index
+2025-11-22 23:02:01,581 - WARNING - regulatory_rag.vector_store - FAISS HNSW is unstable on Windows; using a flat index instead.
+2025-11-22 23:02:01,581 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 23:02:02,881 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 23:02:02,901 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 23:02:03,086 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 23:02:03,430 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 23:02:13,512 - WARNING - regulatory_rag.vector_store - FAISS HNSW is unstable on Windows; using a flat index instead.
+2025-11-22 23:02:13,520 - INFO - regulatory_rag.vector_store - Indexed 7 new chunks (total=7)
+2025-11-22 23:02:31,231 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 23:02:31,252 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 23:02:31,254 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 23:02:35,352 - INFO - regulatory_rag.vector_store - Loading FAISS index from data\index\regulatory_docs.faiss
+2025-11-22 23:02:35,389 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 23:02:36,692 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
+2025-11-22 23:02:36,708 - INFO - regulatory_rag.document_processor - Processing document quantum_computers_faq.pdf
+2025-11-22 23:02:36,872 - WARNING - regulatory_rag.document_processor - unstructured_inference is not installed; using pdfplumber fallback.
+2025-11-22 23:02:37,183 - WARNING - regulatory_rag.document_processor - Table extraction skipped for quantum_computers_faq.pdf: No module named 'camelot'
+2025-11-22 23:02:46,638 - INFO - regulatory_rag.vector_store - Indexed 7 new chunks (total=14)
+2025-11-22 23:05:42,385 - WARNING - regulatory_rag.document_processor - Semantic chunker unavailable: No module named 'langchain_experimental'
+2025-11-22 23:05:42,404 - INFO - regulatory_rag.embeddings - Loading embedding model BAAI/bge-large-en-v1.5 on cpu
+2025-11-22 23:05:42,405 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: BAAI/bge-large-en-v1.5
+2025-11-22 23:05:47,279 - INFO - regulatory_rag.vector_store - Loading FAISS index from data\index\regulatory_docs.faiss
+2025-11-22 23:05:47,307 - INFO - regulatory_rag.retriever - Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 for re-ranking
+2025-11-22 23:05:48,560 - INFO - sentence_transformers.cross_encoder.CrossEncoder - Use pytorch device: cpu
